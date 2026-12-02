@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "pub_date": "2026-12-01T16:01:54+00:00",
-  "notes": "벨 간소 입력과 눌림 모션, 화면 상단 메뉴, 접힌 상태의 승인, Codex·Claude Code 공통 작업 지침을 추가했습니다.",
+  "version": "0.1.3",
+  "pub_date": "2026-12-02T11:57:22Z",
+  "notes": "전체 채팅의 진행 표시와 전송 직후 중단을 수정했습니다.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2F0UU5iLzFnai9Zb2VxNHd2UFN6S3JtTWlHangvNXBGV0o4eGFrYXVIK3czdExwMXYwcGJJRmZ3TndKSTgwUS9BalB3cklxdnVhaWdqZ1hubHR2cnQzdEpucXJma2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQwODIwCWZpbGU6Q29uY2llcmdlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpta2F6Uk9KYmNtVHdjMkJtbXAyUGhTSFAzRS9ZMjFObDZkQjhiVnBLcWFPb2ozYXEzdzgyU1BQWTNwZ0s3MUJicFhXanVhT21DRTZKaHBRODdTU29DUT09Cg==",
-      "url": "https://github.com/HOYUN-Y/homebrew-concierge/releases/download/v0.1.2/Concierge_0.1.2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2F0UU5iLzFnajZVaUVkdXAvL2ZxRWtOUlBIYUxQRFo1dFA5K0dsYjYyNWRwWnhITU1iZlBxVDFiVlhZVER1NWc5ektwdWw4b1RoUXBMZXAxSlE1VTdEeG4wL1o2ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjEyNTU3CWZpbGU6Q29uY2llcmdlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMwpNc2pVdnJTNWdXQVRHOGo1bkMyMUxUT1Y0REJmRVh1TFlXVVM0Q3BEdnNUdVJ3MDFoL2haT0Q1N3FXN0RUS0duQ3NGQzZvMjRtMjFnT2Z0RmJGQWdCUT09Cg==",
+      "url": "https://github.com/HOYUN-Y/homebrew-concierge/releases/download/v0.1.3/Concierge_0.1.3_aarch64.app.tar.gz"
     }
   }
 }
