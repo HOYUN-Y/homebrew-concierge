@@ -1,6 +1,6 @@
 cask "concierge" do
-  version "0.1.4"
-  sha256 "4783b021bdcc2b7e1f9b68e2ec30d8b11f9b4ba36c3fd10702c65ed86fc85162"
+  version "0.1.5"
+  sha256 "4f875fb3121b36a68593bd0f6efb763a82a1b44182c10f64a80a742a852c1569"
 
   url "https://github.com/HOYUN-Y/homebrew-concierge/releases/download/v#{version}/Concierge_#{version}_aarch64.dmg"
   name "Concierge"
