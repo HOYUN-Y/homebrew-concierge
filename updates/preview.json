@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "pub_date": "2026-12-09T12:49:25Z",
-  "notes": "Codex 작업 시작 중에도 Ctrl+Enter를 눌러 첫 대기 메시지의 즉시 전달을 요청할 수 있습니다.",
+  "version": "0.1.6",
+  "pub_date": "2026-12-11T13:28:30Z",
+  "notes": "입력창이 최대 4줄까지 늘어나고 최신 메시지 이동 버튼과 전역 스킬 검색을 사용할 수 있습니다.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2F0UU5iLzFnanlnOUVwTVZIemQ2K3cxUWpUd1N1M1dUNWZ6OFJJK2ZCRndtbUl4V2h2MVUwQXVvTDRmUFZpTmdqRjYzSEVhNHl4SmhxeitBRzBVWUFWRmg2dzcvRXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIwNDU0CWZpbGU6Q29uY2llcmdlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQprQkN3N2lxY2tXRVlrSk5RMWFuUXAyVjhBQnU2V0pyVnhRV0NVTnlNRUhQbjQzSnh4L2pVYk8xN0NLdHZTaHhQaXhYNlNOUzRQQjJrWGFVRG9sM3JDdz09Cg==",
-      "url": "https://github.com/HOYUN-Y/homebrew-concierge/releases/download/v0.1.5/Concierge_0.1.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2F0UU5iLzFnajQwNzl5Ymxabzl1N0d6VVNtOERaMW9LZUMxOUlOVUJwQTc3djRkL3BhLzVPYUhWSEltcnByQXdQaElraE45NHJ2OGZWbHBQUFBnOXppcFBYQVhUTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1NjUxCWZpbGU6Q29uY2llcmdlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNgpOOFRJUFlOVzZ3aDRVN3pFOVJrY0ZzRWhPckhIamVTU1pxME10Zm9PN3BIRmdjbU5kbVhkMGhoV3NTZXBqbm9ReXIraWRWUmJmb3ZMeTBVUzZyQTFCQT09Cg==",
+      "url": "https://github.com/HOYUN-Y/homebrew-concierge/releases/download/v0.1.6/Concierge_0.1.6_aarch64.app.tar.gz"
     }
   }
 }
